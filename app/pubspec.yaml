@@ -1,0 +1,54 @@
+name: card_rebind
+description: 手机号绑定平台追踪 App - 换绑不遗漏
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  flutter_localizations:
+    sdk: flutter
+
+  # 状态管理
+  flutter_riverpod: ^2.5.1
+  riverpod_annotation: ^2.3.5
+
+  # 路由
+  go_router: ^14.2.0
+
+  # UI
+  flutter_screenutil: ^5.9.3
+  flutter_slidable: ^3.1.1
+  flutter_secure_storage: ^9.2.2
+
+  # 工具
+  intl: ^0.20.2
+  uuid: ^4.4.0
+  crypto: ^3.0.3
+  cryptography: ^2.7.0
+  share_plus: ^9.0.0
+  permission_handler: ^11.3.1
+
+  # 本地存储
+  shared_preferences: ^2.2.3
+  hive: ^2.2.3
+  hive_flutter: ^1.1.0
+
+  # 图标
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  build_runner: ^2.4.9
+  riverpod_generator: ^2.4.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+    - assets/icons/
